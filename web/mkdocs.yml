@@ -1,0 +1,44 @@
+site_name: Sound in Space @ UJM
+site_description: Sound in Space Course at UJM
+nav:
+    - Lectures:
+        - ' 1. Space as Musical Material ' : lectures/musical-material.md
+    - Assignments:
+        - ' 1. Space as Musical Material ' : lectures/musical-material.md
+        # - ' 1. Random Note Generator ' : assignments/random.md
+        # - ' 2. Hardware Control ' : assignments/hardware.md
+        # - ' 3. Digital Fabrication ' : assignments/fabrication.md
+        # - ' 4. Final Project Prep ' : assignments/final-proj.md
+
+theme: 
+  name: yeti
+  navigation_depth: 3
+
+site_dir: ../docs
+site_url: https://inria-emeraude.github.io/ujm-spatial-audio/
+
+extra:
+    social:
+        - type: github
+          link: https://inria-emeraude.github.io/ujm-spatial-audio/
+        - type: home
+          link: https://inria-emeraude.github.io/ujm-spatial-audio/
+        - type: envelope
+          link: mailto:romain.michon@univ-st-etienne.fr
+
+plugins:
+  - search
+
+extra_css: [extra.css]
+
+extra:
+  search:
+    language: en
+
+extra_javascript:
+  - https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.1/MathJax.js?config=TeX-AMS-MML_HTMLorMML
+
+markdown_extensions:
+    - mdx_math
+    - markdown_include.include:
+        base_path: './docs'
