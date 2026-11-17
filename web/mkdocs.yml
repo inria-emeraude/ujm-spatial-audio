@@ -3,6 +3,8 @@ site_description: Sound in Space Course at UJM
 nav:
     - Lectures:
         - ' 1. Space as Musical Material ' : lectures/musical-material.md
+        - ' 2. Motion and Spatial Performances ' : lectures/motion.md
+        - ' 3. Spatial Representations ' : lectures/representation.md
     - Assignments:
         - ' 1. Space as Musical Material ' : lectures/musical-material.md
         # - ' 1. Random Note Generator ' : assignments/random.md
