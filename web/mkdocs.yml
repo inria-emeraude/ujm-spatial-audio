@@ -5,8 +5,9 @@ nav:
         - ' 1. Space as Musical Material ' : lectures/musical-material.md
         - ' 2. Motion and Spatial Performances ' : lectures/motion.md
         - ' 3. Spatial Representations ' : lectures/representation.md
-    - Assignments:
-        - ' 1. Space as Musical Material ' : lectures/musical-material.md
+        - ' 4. Ambisonics and Hardware Reasearch ' : lectures/ambisonics-hardware.md
+    - Final Project: final-project.md
+        # - ' 1. Space as Musical Material ' : lectures/musical-material.md
         # - ' 1. Random Note Generator ' : assignments/random.md
         # - ' 2. Hardware Control ' : assignments/hardware.md
         # - ' 3. Digital Fabrication ' : assignments/fabrication.md

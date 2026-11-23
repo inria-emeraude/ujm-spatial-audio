@@ -34,7 +34,6 @@ All of these materials will be posted on the course website at the end of the se
 
 ## Evaluation Criteria
 
-* Continuous assessment: 50%
-* Final project: 50%
+* Final project: 100%
 * Mandatory attendance: –20% on the final grade for each unexcused absence
 * Make-up exam ("rattrapage"): noooo pleeeaaaase :((
