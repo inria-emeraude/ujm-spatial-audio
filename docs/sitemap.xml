@@ -2,26 +2,30 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
          <loc>https://inria-emeraude.github.io/ujm-spatial-audio/</loc>
-         <lastmod>2026-11-23</lastmod>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
          <loc>https://inria-emeraude.github.io/ujm-spatial-audio/final-project/</loc>
-         <lastmod>2026-11-23</lastmod>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
-         <loc>https://inria-emeraude.github.io/ujm-spatial-audio/lectures/ambisonics-hardware/</loc>
-         <lastmod>2026-11-23</lastmod>
+         <loc>https://inria-emeraude.github.io/ujm-spatial-audio/lectures/ambisonics/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://inria-emeraude.github.io/ujm-spatial-audio/lectures/binaural-hardware/</loc>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
          <loc>https://inria-emeraude.github.io/ujm-spatial-audio/lectures/motion/</loc>
-         <lastmod>2026-11-23</lastmod>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
          <loc>https://inria-emeraude.github.io/ujm-spatial-audio/lectures/musical-material/</loc>
-         <lastmod>2026-11-23</lastmod>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
          <loc>https://inria-emeraude.github.io/ujm-spatial-audio/lectures/representation/</loc>
-         <lastmod>2026-11-23</lastmod>
+         <lastmod>2026-11-30</lastmod>
     </url>
 </urlset>
